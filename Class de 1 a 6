@@ -1,0 +1,100 @@
+class Livro:
+    def __init__(self, titulo, autor, paginas):
+        self.titulo = titulo
+        self.autor = autor
+        self.paginas = paginas
+        self.lido = False  # Indica se o livro foi lido
+
+    def ler(self):
+        self.lido = True
+        return f"Você leu '{self.titulo}' de {self.autor}."
+
+    def info(self):
+        return f"Título: {self.titulo}, Autor: {self.autor}, Páginas: {self.paginas}, Lido: {self.lido}"
+
+
+
+class Lampada:
+    def __init__(self, cor, voltagem):
+        self.cor = cor
+        self.voltagem = voltagem
+        self.ligada = False
+
+    def ligar(self):
+        self.ligada = True
+        return "Lâmpada ligada."
+
+    def desligar(self):
+        self.ligada = False
+        return "Lâmpada desligada."
+
+    def estado(self):
+        return f"Lâmpada está {'ligada' if self.ligada else 'desligada'}."
+
+
+        
+class Animal:
+    def __init__(self, especie, idade):
+        self.especie = especie
+        self.idade = idade
+
+    def emitir_som(self):
+        return f"O {self.especie} emite um som."
+
+    def envelhecer(self):
+        self.idade += 1
+        return f"O {self.especie} agora tem {self.idade} anos."
+
+
+
+class Computador:
+    def __init__(self, marca, memoria):
+        self.marca = marca
+        self.memoria = memoria
+        self.ligado = False
+
+    def ligar(self):
+        self.ligado = True
+        return "Computador ligado."
+
+    def desligar(self):
+        self.ligado = False
+        return "Computador desligado."
+
+    def status(self):
+        return f"Computador {self.marca} está {'ligado' if self.ligado else 'desligado'}."
+
+
+
+class Restaurante:
+    def __init__(self, nome, tipo_comida):
+        self.nome = nome
+        self.tipo_comida = tipo_comida
+        self.aberto = False
+
+    def abrir(self):
+        self.aberto = True
+        return f"{self.nome} está aberto."
+
+    def fechar(self):
+        self.aberto = False
+        return f"{self.nome} está fechado."
+
+    def status(self):
+        return f"{self.nome} serve {self.tipo_comida} e está {'aberto' if self.aberto else
+
+
+
+class Celular:
+    def __init__(self, modelo, bateria):
+        self.modelo = modelo
+        self.bateria = bateria  # Porcentagem da bateria
+
+    def carregar(self, carga):
+        self.bateria = min(100, self.bateria + carga)
+        return f"Bateria carregada para {self.bateria}%."
+
+    def usar(self, tempo):
+        consumo = tempo * 5  # Consumo de 5% por unidade de tempo
+        self.bateria = max(0, self.bateria - consumo)
+        return f"Bateria restante: {self.bateria}%."
